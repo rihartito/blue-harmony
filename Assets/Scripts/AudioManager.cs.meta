@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 30672825c291d481384e858c8d86ec93
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - backgroundMusic: {fileID: 8300000, guid: e58be99b5cb864eb0b025597ee5f8706, type: 3}
+  - trashCollectSound: {instanceID: 0}
+  - damageSound: {instanceID: 0}
+  - buttonClickSound: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

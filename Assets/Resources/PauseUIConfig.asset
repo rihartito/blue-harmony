@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99ad773869bf4a1baaa9eb2cd65df907, type: 3}
+  m_Name: PauseUIConfig
+  m_EditorClassIdentifier: 
+  pauseKey: 27
+  levelSelectSceneName: LevelSelectScreen
+  showEscHint: 1
+  stopSfxOnPause: 1
+  titleText: JEDA
+  resumeButtonText: LANJUTKAN
+  levelSelectButtonText: KEMBALI KE PILIH LEVEL
+  hintText: Tekan ESC untuk melanjutkan bermain
+  escHintText: Tekan ESC untuk jeda
+  fontAsset: {fileID: 11400000, guid: 00552730690094ea1af25bb33ff6df22, type: 2}
+  titleFontSize: 80
+  subtitleFontSize: 30
+  buttonFontSize: 32
+  hintFontSize: 22
+  escHintFontSize: 20
+  cardBackground: {fileID: 21300000, guid: cb17f8006e32c48abaaec2c0383c0502, type: 3}
+  overlayBackground: {fileID: 21300000, guid: 74195b8c61865492fb1d0a56e808bec3, type: 3}
+  buttonBackground: {fileID: 21300000, guid: 74195b8c61865492fb1d0a56e808bec3, type: 3}
+  escHintBackground: {fileID: 21300000, guid: cb17f8006e32c48abaaec2c0383c0502, type: 3}
+  overlayColor: {r: 0, g: 0, b: 0, a: 0.75}
+  cardColor: {r: 0.12, g: 0.13, b: 0.18, a: 0.97}
+  titleColor: {r: 1, g: 1, b: 1, a: 1}
+  subtitleColor: {r: 0.8, g: 0.8, b: 0.85, a: 1}
+  hintColor: {r: 0.72, g: 0.72, b: 0.78, a: 1}
+  buttonTextColor: {r: 1, g: 1, b: 1, a: 1}
+  escHintColor: {r: 1, g: 1, b: 1, a: 0.55}
+  escHintBackgroundColor: {r: 0, g: 0, b: 0, a: 0.45}
+  resumeColor: {r: 0.2, g: 0.6, b: 0.25, a: 1}
+  resumeHoverColor: {r: 0.3, g: 0.72, b: 0.35, a: 1}
+  resumePressedColor: {r: 0.12, g: 0.48, b: 0.16, a: 1}
+  levelSelectColor: {r: 0.85, g: 0.32, b: 0.18, a: 1}
+  levelSelectHoverColor: {r: 0.95, g: 0.42, b: 0.26, a: 1}
+  levelSelectPressedColor: {r: 0.68, g: 0.22, b: 0.1, a: 1}
+  cardShadowColor: {r: 0, g: 0, b: 0, a: 0.5}
+  buttonShadowColor: {r: 0, g: 0, b: 0, a: 0.35}
+  cardSize: {x: 760, y: 560}
+  cardShadowDistance: {x: 6, y: -6}
+  titlePosition: {x: 0, y: 150}
+  titleSize: {x: 640, y: 100}
+  subtitlePosition: {x: 0, y: -125}
+  subtitleSize: {x: 400, y: 50}
+  hintPosition: {x: 0, y: -215}
+  hintSize: {x: 640, y: 40}
+  resumeButtonPosition: {x: 0, y: -10}
+  levelSelectButtonPosition: {x: 0, y: -120}
+  buttonSize: {x: 600, y: 120}
+  buttonShadowDistance: {x: 3, y: -3}
+  escHintSize: {x: 240, y: 38}
+  escHintPosition: {x: -24, y: 24}
+  canvasSortingOrder: 1000
+  referenceResolution: {x: 1920, y: 1080}
